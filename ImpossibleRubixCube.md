@@ -1,4 +1,4 @@
-2019_05_03_justrubikcube
+
 
 [![Default Alt](https://img.youtube.com/vi/PLAFNvxDPMw/maxresdefault.jpg)](https://youtu.be/PLAFNvxDPMw?t=172)  
 https://youtu.be/PLAFNvxDPMw?t=172
