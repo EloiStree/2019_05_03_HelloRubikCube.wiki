@@ -1,0 +1,5 @@
+# Easy Rubik Cube
+## Notify
+- [Suggestion](https://github.com/EloiStree/HelloRubikCube/issues/new?title=Suggestion:)
+- [Question](https://github.com/EloiStree/HelloRubikCube/issues/new?title=Question:)
+- [Bug](https://github.com/EloiStree/HelloRubikCube/issues/new?title=Bug:)
