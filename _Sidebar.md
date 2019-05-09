@@ -1,3 +1,7 @@
+# Hello Rubik Cube
+## Solve it
+- Easy: [Classic Ways](ClassicSolutions)
+- Hard: [Fridrich](Fridrich)
 # Easy Rubik Cube
 ## Notify
 - [Suggestion](https://github.com/EloiStree/HelloRubikCube/issues/new?title=Suggestion:)
