@@ -6,4 +6,4 @@
 
 # English
 - [Explained by a kid](https://youtu.be/1QXKHykSEDc?list=PLfOULzCct2SKm5zjwfsoRne-OKP9Clb7d&t=4)
-- [Fully Explained by a rubik Youtuber](https://www.youtube.com/watch?v=IW_BBp3FPMQ&feature=youtu.be)
+- [Fully Explained by a Rubik youtuber](https://www.youtube.com/watch?v=IW_BBp3FPMQ&feature=youtu.be)
