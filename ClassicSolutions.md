@@ -2,4 +2,4 @@
 - [Guide: Francocube](https://www.francocube.com/cyril/rubik_index)
 
 # English
-- 
+- [Explained by a kid](https://youtu.be/1QXKHykSEDc?list=PLfOULzCct2SKm5zjwfsoRne-OKP9Clb7d&t=4)
