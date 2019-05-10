@@ -1,3 +1,6 @@
+# Inspiration playlist
+[Playlist](https://www.youtube.com/playlist?list=PLfOULzCct2SKm5zjwfsoRne-OKP9Clb7d)
+
 # FR
 - [Guide: Francocube](https://www.francocube.com/cyril/rubik_index)
 
