@@ -1,6 +1,6 @@
 ## Objective
 ### Main
-1. Teach the player how to resolved the Rubik cube without breaking your head on a wall.
+1. Teach the player how to resolved the Rubik cube without breaking his head on a wall.
 2. Train the player to resolve the cube in less that 5 minutes in the application.
 3. Teach the player to be able to do it in real life.
 ### Secondary
