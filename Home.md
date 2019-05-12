@@ -11,6 +11,6 @@ Welcome to the HelloRubixCube wiki!
 2. Application without bug and suitable to mass public
 3. Create "Offline multiplayer"
 
-## Third
+### Third
 1. Create competitive multiplayer
 2. Create several mini-game allowing the player to have fun and use it as a tool.
