@@ -1,5 +1,5 @@
 ``` cs
-public interface IHandler{
+public interface IInputHandler{
   void OnFocusEnter();  
   void OnInputDown();
   void OnInputUp();
