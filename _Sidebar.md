@@ -4,6 +4,9 @@
 - Hard: [Fridrich](Fridrich)
 # Easy Rubik Cube
  - [Objective](EasyRubikCubeObjective)
+ - Scripts
+   - [InputHandler](InputHandler)
+   - [Rubik Cube](RubikCube)
 ## Notify
 - [Suggestion](https://github.com/EloiStree/HelloRubikCube/issues/new?title=Suggestion:)
 - [Question](https://github.com/EloiStree/HelloRubikCube/issues/new?title=Question:)
